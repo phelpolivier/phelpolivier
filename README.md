@@ -1,6 +1,4 @@
-## Hi there 👋
-
-![Banner]("[https://github.com/phelpolivier/phelpolivier/blob/main/WhatsApp%20Image%202026-12-01%20at%2017.10.49.jpeg](https://github.com/phelpolivier/phelpolivier/blob/main/WhatsApp%20Image%202026-12-01%20at%2017.10.49.jpeg)")
+<img src="https://github.com/phelpolivier/phelpolivier/blob/main/WhatsApp%20Image%202026-12-01%20at%2017.10.49.jpeg" alt="">
 
 ## About us 
 
