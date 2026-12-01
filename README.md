@@ -1,5 +1,15 @@
 ## Hi there 👋
 
+## About us 
+
+I'm Phelipe Estevam, I'm 17 and I'm studyng Systems Analysis and Development at Etec de Cotia  
+
+🎯 My objective is to become a renowned developer, learning more every single day and improving people's lives through my work.
+
+## Technologies
+
+
+
 <!--
 **phelpolivier/phelpolivier** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
