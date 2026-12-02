@@ -8,6 +8,46 @@ I'm Phelipe Estevam, I'm 17 and I'm studyng Systems Analysis and Development at 
 
 ## Technologies
 
+### Web develop
+
+<p align="left">
+
+<img src="https://skillicons.dev/icons?i=html,css,js" />
+
+</p>
+
+### Tools
+
+<p align="left">
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,claude" />
+
+</p>
+
+### Back-end
+
+<p align="left">
+
+<img src="https://skillicons.dev/icons?i=nodejs,csharp,java,python,mysql,mariadb" />
+
+</p>
+
+## Projects
+
+### Portfólio 
+A place that brings together the key projects
+Link: 
+
+### Galea
+My TCC project: A courses platform gamified focused in peoples with TDAH
+
+### Café & Aroma
+Project made in 1° Collegial: A web shop from a coffee maker
+
+## Statics
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=madushadhanushka&theme=tokyonight" alt="mystreak"/>
+
 
 
 <!--
