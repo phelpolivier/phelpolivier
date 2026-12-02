@@ -6,6 +6,8 @@ I'm Phelipe Estevam, I'm 17 and I'm studyng Systems Analysis and Development at 
 
 🎯 My objective is to become a renowned developer, learning more every single day and improving people's lives through my work.
 
+<img src="https://github-readme-stats.vercel.app/api?username=phelipe&show_icons=true&include_all_commits=true&count_private=true">
+
 ## Technologies
 
 ### Web develop
