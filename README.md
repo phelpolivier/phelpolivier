@@ -46,7 +46,7 @@ Project made in 1° Collegial: A web shop from a coffee maker
 
 ## Statics
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=madushadhanushka&theme=tokyonight" alt="mystreak"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=phelpolivier&theme=tokyonight" alt="mystreak"/>
 
 
 
